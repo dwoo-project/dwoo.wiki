@@ -1,0 +1,18 @@
+```php
+<?php
+// Register Dwoo Autoloader
+require 'lib/Dwoo/Autoloader.php';
+Dwoo\Autoloader::register();
+
+// Call Dwoo core
+$dwoo = new Dwoo\Core();
+
+// Create some data
+$data = array('a'=>5, 'b'=>6);
+
+// Output the result now ...
+$dwoo->output('path/to/index.tpl', $data);
+// ... or get it to use it somewhere else (set "echo" before)
+$dwoo->get('path/to/index.tpl', $data);
+
+```
