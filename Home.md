@@ -1,7 +1,7 @@
 # Dwoo Documentation
 Read the online documentation to learn more about Dwoo.
 
-* Introduction / Installation
+* [Introduction / Installation](https://github.com/emulienfou/dwoo2/wiki/Introduction)
 * Dwoo for Designers
 * Dwoo for Developers
 * Extending Dwoo
