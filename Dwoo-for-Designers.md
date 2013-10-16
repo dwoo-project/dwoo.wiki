@@ -26,3 +26,11 @@ Below is a minimal template that illustrates a few basics. We will cover the det
 ```
 
 In Dwoo there is only one kind of delimiter: `{...}` used `variables`, `expressions` and `tags`.
+
+##IDEs Integration
+Seeing that Dwoo use the same syntax as Smarty, you can find many support of syntax highlighting and auto-completion such as :
+* Eclipse via the [Smarty Plugin](https://code.google.com/p/smartypdt/)
+* PhpStorm (native)
+* and more ...
+
+##Variables
