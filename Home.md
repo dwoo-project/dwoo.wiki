@@ -2,7 +2,7 @@
 Read the online documentation to learn more about Dwoo.
 
 * [Introduction / Installation](https://github.com/emulienfou/dwoo2/wiki/Introduction)
-* Dwoo for Designers
+* [Dwoo for Designers](https://github.com/emulienfou/dwoo2/wiki/Dwoo-for-Designers)
 * Dwoo for Developers
 * Extending Dwoo
 * License
