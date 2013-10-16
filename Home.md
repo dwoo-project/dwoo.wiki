@@ -5,6 +5,8 @@ It carries the weight of it's age, having old features that are inconsistent com
 Hence Dwoo was born, hoping to provide a more up to date and stronger engine.  
 So far it has proven to be faster than Smarty in many areas, and it provides a compatibility layer to allow developers that have been using Smarty for years to switch their application over to Dwoo progressively.
 
+###Dwoo version 2.0
+
 ##Developers Documentation
 ###Dwoo users
 ###Smarty user ?
