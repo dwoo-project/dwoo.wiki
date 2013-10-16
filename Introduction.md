@@ -7,7 +7,35 @@ Developing with Dwoo can be broken up into two parts:
 * Creating, initializing and managing the Dwoo runtime;
 * Templating with the Dwoo templating language.
 
+## A bit of history
+Dwoo is a PHP5 Template Engine that was started in early 2008.  
+The idea came from the fact that [Smarty](http://www.smarty.net/), a well known template engine, is getting older and older.  
+It carries the weight of it's age, having old features that are inconsistent compared to newer ones, being written for PHP4 its Object Oriented aspect doesn't take advantage of PHP5's more advanced features in the area, etc.  
+Hence Dwoo was born, hoping to provide a more up to date and stronger engine.  
+So far it has proven to be faster than Smarty in many areas, and it provides a compatibility layer to allow developers that have been using Smarty for years to switch their application over to Dwoo progressively.
+
 ##Prerequisites
 Dwoo 2.0 embedded new features of PHP like Namespaces, so it need at least **PHP 5.3** to run.
 
 ##Installation
+Dwoo not provide a `Composer` installer so you need to include the sources of Dwoo directly in your project and calling the Dwoo Autoloader.
+
+##Basic usage
+This section gives you a brief introduction for include and load Dwoo in your project.
+```php
+<?php
+// Include the main class, the rest will be automatically loaded
+require 'lib/Dwoo/Autoloader.php';
+Dwoo\Autoloader::register();
+
+// Create the controller, it is reusable and can render multiple templates
+$dwoo = new Dwoo\Core();
+
+// Create some data
+$data = array('a'=>5, 'b'=>6);
+
+// Output the result ... 
+$dwoo->output('path/to/index.tpl', $data);
+// ... or get it to use it somewhere else
+echo $dwoo->get('path/to/index.tpl', $data);
+```
