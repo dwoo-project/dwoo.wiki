@@ -7,5 +7,5 @@ So far it has proven to be faster than Smarty in many areas, and it provides a c
 
 ###Dwoo version 2.0
 Dwoo 2.0 is an oriented object PHP5 Template Engine based on Smarty.  
-After 2 years of **End Of Life**, I decided to develop the version 2 of Dwoo including `Namespaces`, `CamelCase` and new powerful features offered by PHP 5.3.
+After 2 years of **End Of Life**, I decided to develop the version 2 of Dwoo including `Namespaces`, `CamelCase` and new powerful features offered by PHP 5.3.  
 Dwoo is faster and easier to use than Smarty 3.
