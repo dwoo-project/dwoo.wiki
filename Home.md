@@ -9,3 +9,6 @@ Read the online documentation to learn more about Dwoo.
 
 #Dwoo Reference
 Browse the online reference to learn more about built-in features.
+
+##Blocks
+##Functions
