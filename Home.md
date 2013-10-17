@@ -41,7 +41,7 @@ Browse the online reference to learn more about built-in features.
 * [counter](https://github.com/emulienfou/dwoo2/wiki/Functions:counter)
 * [cycle](https://github.com/emulienfou/dwoo2/wiki/Functions:cycle)
 * [date_format](https://github.com/emulienfou/dwoo2/wiki/Functions:date_format)
-* default
+* [default](https://github.com/emulienfou/dwoo2/wiki/Functions:default)
 * do
 * dump
 * escape
