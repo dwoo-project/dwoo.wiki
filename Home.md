@@ -38,7 +38,7 @@ Browse the online reference to learn more about built-in features.
 * [count_paragraphs](https://github.com/emulienfou/dwoo2/wiki/Functions:count_paragraphs)
 * [count_sentences](https://github.com/emulienfou/dwoo2/wiki/Functions:count_sentences)
 * [count_words](https://github.com/emulienfou/dwoo2/wiki/Functions:count_words)
-* counter
+* (counter](https://github.com/emulienfou/dwoo2/wiki/Functions:counter)
 * cycle
 * date_format
 * default
