@@ -22,4 +22,47 @@ echo $dwoo->get('path/to/index.tpl', $data);
 
 ##File & Data objects
 
+```php
+<?php
+require 'lib/Dwoo/Autoloader.php';
+Dwoo\Autoloader::register();
+
+$dwoo = new Dwoo\Core();
+
+// Load a template file, this is reusable if you want to render multiple times the same template with different data
+$tpl = new Dwoo\Template\File('path/to/index.tpl');
+
+// Create a data set, this data set can be reused to render multiple templates if it contains enough data to fill them all
+$data = new Dwoo\Data();
+
+// Fill it with some data 
+$data->assign('foo', 'BAR');
+$data->assign('bar', 'BAZ');
+
+// Output the result ... 
+$dwoo->output($tpl, $data); 
+// ... or get it to use it somewhere else 
+echo $dwoo->get($tpl, $data);
+```
+
 ##Compiler object
+
+```php
+<?php
+require 'lib/Dwoo/Autoloader.php';
+Dwoo\Autoloader::register();
+
+$dwoo = new Dwoo\Core();
+$tpl = new Dwoo\Template\File('path/to/index.tpl');
+$data = array('a' => 5, 'b' => 6);
+ 
+// Create the compiler instance
+$compiler = new Dwoo\Compiler();
+// Add a pre-processor that is in one of the plugin directories
+$compiler->addPreProcessor('Processor_Name', true);
+// .. Or a custom filter you made
+$compiler->addPreProcessor('Processor_Function_Name');
+ 
+// Output the result and provide the compiler to use
+$dwoo->output($tpl, $data, $compiler);
+```
