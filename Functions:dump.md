@@ -4,10 +4,10 @@ dump($value)
 ```
 * **value** : the variable to display
 
-##Example:
+##Example
 ```
 {dump $}
 ```
 
-##Output:
+##Output
 Will output an array of all variables global.
