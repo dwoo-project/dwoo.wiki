@@ -13,7 +13,7 @@ mailto(string $address, [ string $text = null, [ string $subject = null, [ strin
 * **extra** : additional attributes to add to the <a> tag
 
 ##Example
-``html
+```html
 {mailto "test@gmail.com" "Name" "subject"}
 ```
 
