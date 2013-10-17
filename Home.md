@@ -42,7 +42,7 @@ Browse the online reference to learn more about built-in features.
 * [cycle](https://github.com/emulienfou/dwoo2/wiki/Functions:cycle)
 * [date_format](https://github.com/emulienfou/dwoo2/wiki/Functions:date_format)
 * [default](https://github.com/emulienfou/dwoo2/wiki/Functions:default)
-* do
+* [do](https://github.com/emulienfou/dwoo2/wiki/Functions:do)
 * dump
 * escape
 * eval
