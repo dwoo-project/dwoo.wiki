@@ -40,7 +40,7 @@ Browse the online reference to learn more about built-in features.
 * [count_words](https://github.com/emulienfou/dwoo2/wiki/Functions:count_words)
 * [counter](https://github.com/emulienfou/dwoo2/wiki/Functions:counter)
 * [cycle](https://github.com/emulienfou/dwoo2/wiki/Functions:cycle)
-* date_format
+* [date_format](https://github.com/emulienfou/dwoo2/wiki/Functions:date_format)
 * default
 * do
 * dump
