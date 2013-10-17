@@ -31,7 +31,7 @@ Browse the online reference to learn more about built-in features.
 * with
 
 ##Functions/Modifiers
-* assign
+* [assign](https://github.com/emulienfou/dwoo2/wiki/Functions:assign)
 * capitalize
 * cat
 * count_characters
