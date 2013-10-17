@@ -45,31 +45,31 @@ Browse the online reference to learn more about built-in features.
 * [do](https://github.com/emulienfou/dwoo2/wiki/Functions:do)
 * [doc_type](https://github.com/emulienfou/dwoo2/wiki/Functions:doc_type)
 * [dump](https://github.com/emulienfou/dwoo2/wiki/Functions:dump)
-* escape
-* eval
-* extends
-* fetch
-* include
-* indent
-* isset
-* load_templates
-* lower
-* mailto
-* math
-* nl2br
-* optional
-* regex_replace
-* replace
-* reverse
-* safe
-* spacify
-* string_format
-* strip_tags
-* tif
-* truncate
-* upper
-* whitespace (strip)
-* wordwrap
+* [escape](https://github.com/emulienfou/dwoo2/wiki/Functions:escape)
+* [eval](https://github.com/emulienfou/dwoo2/wiki/Functions:eval)
+* [extends](https://github.com/emulienfou/dwoo2/wiki/Functions:extends)
+* [fetch](https://github.com/emulienfou/dwoo2/wiki/Functions:fetch)
+* [include](https://github.com/emulienfou/dwoo2/wiki/Functions:include)
+* [indent](https://github.com/emulienfou/dwoo2/wiki/Functions:indent)
+* [isset](https://github.com/emulienfou/dwoo2/wiki/Functions:isset)
+* [load_templates](https://github.com/emulienfou/dwoo2/wiki/Functions:load_templates)
+* [lower](https://github.com/emulienfou/dwoo2/wiki/Functions:lower)
+* [mailto](https://github.com/emulienfou/dwoo2/wiki/Functions:mailto)
+* [math](https://github.com/emulienfou/dwoo2/wiki/Functions:math)
+* [nl2br](https://github.com/emulienfou/dwoo2/wiki/Functions:nl2br)
+* [optional](https://github.com/emulienfou/dwoo2/wiki/Functions:optional)
+* [regex_replace](https://github.com/emulienfou/dwoo2/wiki/Functions:regex_replace)
+* [replace](https://github.com/emulienfou/dwoo2/wiki/Functions:replace)
+* [reverse](https://github.com/emulienfou/dwoo2/wiki/Functions:reverse)
+* [safe](https://github.com/emulienfou/dwoo2/wiki/Functions:safe)
+* [spacify](https://github.com/emulienfou/dwoo2/wiki/Functions:spacify)
+* [string_format](https://github.com/emulienfou/dwoo2/wiki/Functions:string_format)
+* [strip_tags](https://github.com/emulienfou/dwoo2/wiki/Functions:strip_tags)
+* [tif](https://github.com/emulienfou/dwoo2/wiki/Functions:tif)
+* [truncate](https://github.com/emulienfou/dwoo2/wiki/Functions:truncate)
+* [upper](https://github.com/emulienfou/dwoo2/wiki/Functions:upper)
+* [whitespace (strip)](https://github.com/emulienfou/dwoo2/wiki/Functions:whitespace)
+* [wordwrap](https://github.com/emulienfou/dwoo2/wiki/Functions:wordwrap)
 
 ##Helpers
 * array
