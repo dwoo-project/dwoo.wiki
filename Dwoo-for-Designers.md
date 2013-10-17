@@ -97,6 +97,39 @@ Sometimes you may need to pass variables to another template without wanting to 
 ```
 
 ##Template Inheritance
+The most powerful part of Twig is template inheritance. Template inheritance allows you to build a base "skeleton" template that contains all the common elements of your site and defines blocks that child templates can override.
+
+Sounds complicated but is very basic. It's easier to understand it by starting with an example.
+
+Let's define a base template, base.html, which defines a simple HTML skeleton document that you might use for a simple two-column page:
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>{block "title"}My site name{/block}</title>
+    {* css includes, etc. *}
+  </head>
+  <body>
+    <h1>{block "page-title"}Default page title{/block}</h1>
+    <div id="content">
+      {block "content"}
+        Welcome to my amazing homepage
+      {/block}
+    </div>
+  </body>
+</html>
+```
+
+In this example, the block tags define four blocks that child templates can fill in. All the block tag does is to tell the template engine that a child template may override those portions of the template.
+
+A child template might look like this:
+```html
+{extends "base.html"}
+ 
+{block "title"}
+Gallery
+{/block}
+```
 
 ##HTML Escaping
 
