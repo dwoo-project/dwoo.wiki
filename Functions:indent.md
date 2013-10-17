@@ -6,7 +6,7 @@ indent(string $value, [ int $by = 4, [ string $char = ' ' ]])
 * **by** : how many characters should be inserted before each line
 * **char** : the character(s) to insert
 
-Example
+##Example
 ```html
 baseline
 {indent "foo bar baz
