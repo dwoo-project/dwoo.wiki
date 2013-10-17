@@ -16,7 +16,9 @@ Variable contains: {$myVar}
 Variable contains: test string
 ```
 
-##Note that this plugin was mostly provided for smarty compatibility, it is easier to do it with the = operator, just as in any language, using :
+
+##Note that
+this plugin was mostly provided for smarty compatibility, it is easier to do it with the = operator, just as in any language, using :
 
 ```html
 {$myVar='test string'}
