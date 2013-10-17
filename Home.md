@@ -11,4 +11,61 @@ Read the online documentation to learn more about Dwoo.
 Browse the online reference to learn more about built-in features.
 
 ##Blocks
+* auto_escape
+* block
+* capture
+* {* comments *}
+* dynamic
+* else
+* elseif
+* for
+* foreach
+* foreachelse
+* forelse
+* if
+* literal
+* loop
+* strip
+* template
+* textformat
+* with
+
 ##Functions
+* assign
+* capitalize
+* cat
+* count_characters
+* count_paragraphs
+* count_sentences
+* count_words
+* counter
+* cycle
+* date_format
+* default
+* do
+* dump
+* escape
+* eval
+* extends
+* fetch
+* include
+* indent
+* isset
+* load_templates
+* lower
+* mailto
+* math
+* nl2br
+* optional
+* regex_replace
+* replace
+* reverse
+* safe
+* spacify
+* string_format
+* strip_tags
+* tif
+* truncate
+* upper
+* whitespace (strip)
+* wordwrap
