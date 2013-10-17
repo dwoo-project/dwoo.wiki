@@ -97,7 +97,7 @@ Sometimes you may need to pass variables to another template without wanting to 
 ```
 
 ##Template Inheritance
-The most powerful part of Twig is template inheritance. Template inheritance allows you to build a base "skeleton" template that contains all the common elements of your site and defines blocks that child templates can override.
+The most powerful part of Dwoo is template inheritance. Template inheritance allows you to build a base "skeleton" template that contains all the common elements of your site and defines blocks that child templates can override.
 
 Sounds complicated but is very basic. It's easier to understand it by starting with an example.
 
@@ -131,6 +131,22 @@ Gallery
 {/block}
 ```
 
+It's possible to render the contents of the parent block by using the parent function. This gives back the results of the parent block:
+```html
+{extends "base.html"}
+ 
+{block "title"}Home - {$dwoo.parent}{/block}
+```
+
 ##HTML Escaping
+If you want to display, for some reasons the HTML code of a part of a code, you can use the function `escape`:
+```html
+{"some <strong>html</strong> tags"|escape}
+```
+will output: 
+```html
+some &lt;strong&gt;html&lt;/strong&gt; tags
+```
 
 ##Extensions
+Dwoo can be easily extended.
