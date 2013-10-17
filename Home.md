@@ -36,7 +36,7 @@ Browse the online reference to learn more about built-in features.
 * [cat](https://github.com/emulienfou/dwoo2/wiki/Functions:cat)
 * [count_characters](https://github.com/emulienfou/dwoo2/wiki/Functions:count_characters)
 * [count_paragraphs](https://github.com/emulienfou/dwoo2/wiki/Functions:count_paragraphs)
-* count_sentences
+* [count_sentences](https://github.com/emulienfou/dwoo2/wiki/Functions:count_sentences)
 * count_words
 * counter
 * cycle
