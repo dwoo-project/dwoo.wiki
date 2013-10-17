@@ -32,7 +32,7 @@ Browse the online reference to learn more about built-in features.
 
 ##Functions/Modifiers
 * [assign](https://github.com/emulienfou/dwoo2/wiki/Functions:assign)
-* capitalize
+* [capitalize](https://github.com/emulienfou/dwoo2/wiki/Functions:capitalize)
 * cat
 * count_characters
 * count_paragraphs
