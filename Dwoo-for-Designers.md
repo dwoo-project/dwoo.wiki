@@ -45,10 +45,10 @@ You can use a dot (.) to access attributes of a variable (methods or properties 
 
 ##Global Variables
 The following variables are always available in templates:
-* _{$.version}_ : Version number of Dwoo
-* _{$.ad}_ : Link to dwoo website
-* _{$.now}_ : Request time to execute the page
-* _{$.charset}_ : Return the used charset (default: utf-8)
+* `{$.version}` : Version number of Dwoo
+* `{$.ad}` : Link to dwoo website
+* `{$.now}` : Request time to execute the page
+* `{$.charset}` : Return the used charset (default: utf-8)
 
 ##Functions
 Functions can be called to generate content. Functions are called by their name followed by parentheses and may have arguments.  
