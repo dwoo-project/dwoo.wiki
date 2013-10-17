@@ -34,7 +34,7 @@ Browse the online reference to learn more about built-in features.
 * [assign](https://github.com/emulienfou/dwoo2/wiki/Functions:assign)
 * [capitalize](https://github.com/emulienfou/dwoo2/wiki/Functions:capitalize)
 * [cat](https://github.com/emulienfou/dwoo2/wiki/Functions:cat)
-* count_characters
+* [count_characters](https://github.com/emulienfou/dwoo2/wiki/Functions:count_characters)
 * count_paragraphs
 * count_sentences
 * count_words
