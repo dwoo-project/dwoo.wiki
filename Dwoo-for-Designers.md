@@ -48,5 +48,19 @@ You can use a dot (.) to access attributes of a variable (methods or properties 
 The following variables are always available in templates:
 * _{$.version}_ : Version number of Dwoo
 * _{$.ad}_ : Link to dwoo website
-* _{$.now}_ : Request time to execute the page)
+* _{$.now}_ : Request time to execute the page
 * _{$.charset}_ : Return the used charset (default: utf-8)
+
+##Functions
+
+##Named Arguments
+
+##Comments
+
+##Including other Templates
+
+##Template Inheritance
+
+##HTML Escaping
+
+##Extensions
