@@ -43,7 +43,8 @@ Browse the online reference to learn more about built-in features.
 * [date_format](https://github.com/emulienfou/dwoo2/wiki/Functions:date_format)
 * [default](https://github.com/emulienfou/dwoo2/wiki/Functions:default)
 * [do](https://github.com/emulienfou/dwoo2/wiki/Functions:do)
-* dump
+* [doc_type](https://github.com/emulienfou/dwoo2/wiki/Functions:doc_type)
+* [dump](https://github.com/emulienfou/dwoo2/wiki/Functions:dump)
 * escape
 * eval
 * extends
