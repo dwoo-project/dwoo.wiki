@@ -10,7 +10,7 @@ Read the online documentation to learn more about Dwoo.
 #Dwoo Reference
 Browse the online reference to learn more about built-in features.
 
-##Blocks
+##Blocks/Tags
 * auto_escape
 * block
 * capture
@@ -30,7 +30,7 @@ Browse the online reference to learn more about built-in features.
 * textformat
 * with
 
-##Functions
+##Functions/Modifiers
 * assign
 * capitalize
 * cat
@@ -69,3 +69,12 @@ Browse the online reference to learn more about built-in features.
 * upper
 * whitespace (strip)
 * wordwrap
+
+##Helpers
+* array
+
+##Pre-Processors
+* smarty_compat
+
+##Filters
+* html_format
