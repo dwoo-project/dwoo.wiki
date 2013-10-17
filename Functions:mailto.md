@@ -17,7 +17,7 @@ mailto(string $address, [ string $text = null, [ string $subject = null, [ strin
 {mailto "test@gmail.com" "Name" "subject"}
 ```
 
-Output
+##Output
 ```
 <a href="mailto:test@gmail.com?subject=subject" >Name</a>
 ```
