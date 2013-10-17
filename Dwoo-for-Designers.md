@@ -34,3 +34,19 @@ Seeing that Dwoo use the same syntax as Smarty, you can find many support of syn
 * and more ...
 
 ##Variables
+The application passes variables to the templates you can mess around in the template. Variables may have attributes or elements on them you can access too. How a variable looks like heavily depends on the application providing those.
+
+You can use a dot (.) to access attributes of a variable (methods or properties of a PHP object, or items of a PHP array), or the so-called "subscript" syntax ([]):
+```php
+<?php
+{$foo}
+{$foo.bar}
+{$foor['bar']}
+```
+
+##Global Variables
+The following variables are always available in templates:
+* _{$.version}_ : Version number of Dwoo
+* _{$.ad}_ : Link to dwoo website
+* _{$.now}_ : Request time to execute the page)
+* _{$.charset}_ : Return the used charset (default: utf-8)
