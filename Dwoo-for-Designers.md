@@ -37,8 +37,7 @@ Seeing that Dwoo use the same syntax as Smarty, you can find many support of syn
 The application passes variables to the templates you can mess around in the template. Variables may have attributes or elements on them you can access too. How a variable looks like heavily depends on the application providing those.
 
 You can use a dot (.) to access attributes of a variable (methods or properties of a PHP object, or items of a PHP array), or the so-called "subscript" syntax ([]):
-```php
-<?php
+```html
 {$foo}
 {$foo.bar}
 {$foor['bar']}
@@ -52,12 +51,50 @@ The following variables are always available in templates:
 * _{$.charset}_ : Return the used charset (default: utf-8)
 
 ##Functions
+Functions can be called to generate content. Functions are called by their name followed by parentheses and may have arguments.  
+For example with the function `date_format`:
+```html
+{date_format "now" "Y-m-j"}
+```
 
 ##Named Arguments
+Using named arguments makes your templates more explicit about the meaning of the values you pass as arguments:
+```html
+{date_format value="now" format"Y-m-j"}
+```
+
+Named arguments also allow you to skip some arguments for which you don't want to change the default value:
+```html
+{date_format format="m/d/y" timestamp=$.now modify="+150 day"}
+```
 
 ##Comments
+To comment-out part of a line in a template, use the comment syntax {* ... *}.  
+These comments are handled by Dwoo, and are not sent as output to the browser, unlike HTML comments.  
+This is useful for debugging or to add information for other template designers or yourself:
+```html
+{* This is a Dwoo comment *}
+ 
+{*
+ * This is a multi line
+ * Dwoo comment!
+ *}
+ 
+{*
+  This is also a comment
+*}
+```
 
 ##Including other Templates
+The include function is useful to include a template and return the rendered content of that template into the current one:
+```html
+{include('header.html')}
+```
+
+Sometimes you may need to pass variables to another template without wanting to include them in the data parameter of the get or output methods of the Dwoo class. This can be done by adding them in as parameters as the following example illustrates:
+```html
+{include(file='site_header.tpl' title='About Us')}
+```
 
 ##Template Inheritance
 
