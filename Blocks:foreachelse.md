@@ -1,0 +1,1 @@
+This is supported for smarty compatibility but you should just use the generic [else](https://github.com/emulienfou/dwoo2/wiki/Blocks:else) block instead.
