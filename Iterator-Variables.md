@@ -11,4 +11,4 @@ Those variables are special variables that are automatically added to the [$dwoo
 ##Facts
 * You access them through `{$dwoo.<plugin (foreach, loop or for)>.<foreach name>.<var>}`
 * If you don't provide the name argument to a plugin, it will use the name "default" by default, which means that for example you can access a foreach var with `{$dwoo.foreach.default.first}`
-* The `$dwoo` var can be [shortened]() as `$` which means that `{$.foreach.default.first}` would also work.
+* The `$dwoo` var can be [shortened](https://github.com/emulienfou/dwoo2/wiki/Shortcuts) as `$` which means that `{$.foreach.default.first}` would also work.
