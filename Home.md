@@ -55,6 +55,7 @@ Browse the online reference to learn more about built-in features.
 * [fetch](https://github.com/emulienfou/dwoo2/wiki/Functions:fetch)
 * [format_size](https://github.com/emulienfou/dwoo2/wiki/Functions:format_size)
 * [google_analytics](https://github.com/emulienfou/dwoo2/wiki/Functions:google_analytics)
+* [gravatar](https://github.com/emulienfou/dwoo2/wiki/Functions:gravatar)
 * [include](https://github.com/emulienfou/dwoo2/wiki/Functions:include)
 * [indent](https://github.com/emulienfou/dwoo2/wiki/Functions:indent)
 * [isset](https://github.com/emulienfou/dwoo2/wiki/Functions:isset)
