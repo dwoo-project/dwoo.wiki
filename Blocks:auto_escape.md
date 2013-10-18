@@ -17,5 +17,7 @@ auto_escape(mixed $enabled)
 ##Output
 ```
 <a href="javascript:jsAttack()">EvilTroll</a>
+&lt;a href="javascript:jsAttack()"&gt;EvilTroll&lt;/a&gt;
 ```
-> This result will be interpreted as HTML by the browser.
+> First result will be interpreted as HTML by the browser.
+> Second result will be interpreted as text by the browser.
