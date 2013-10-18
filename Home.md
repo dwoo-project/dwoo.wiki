@@ -10,6 +10,10 @@ Read the online documentation to learn more about Dwoo.
 #Dwoo Reference
 Browse the online reference to learn more about built-in features.
 
+* [Iterator Variables](https://github.com/emulienfou/dwoo2/wiki/Iterator-Variables)
+* [Dwoo Variables]()
+* [Shortcuts]()
+
 ##Blocks/Tags
 * [auto_escape](https://github.com/emulienfou/dwoo2/wiki/Blocks:auto_escape)
 * [block](https://github.com/emulienfou/dwoo2/wiki/Blocks:block)
