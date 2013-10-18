@@ -6,7 +6,7 @@ auto_escape(mixed $enabled)
 
 ##Example
 ```html
-{$user="<a href="javascript:jsAttack()">EvilTroll</a>"}
+{$user="<a href=\\"javascript:jsAttack()\\">EvilTroll</a>"}
 {$user} {* => no escaping, if you didn't filter your data in your php code, this is potentially harmful user input *}
  
 {auto_escape on}
