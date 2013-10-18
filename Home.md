@@ -11,24 +11,24 @@ Read the online documentation to learn more about Dwoo.
 Browse the online reference to learn more about built-in features.
 
 ##Blocks/Tags
-* auto_escape
-* block
-* capture
-* {* comments *}
-* dynamic
-* else
-* elseif
-* for
-* foreach
-* foreachelse
-* forelse
-* if
-* literal
-* loop
-* strip
-* template
-* textformat
-* with
+* [auto_escape](https://github.com/emulienfou/dwoo2/wiki/Blocks:auto_escape)
+* [block](https://github.com/emulienfou/dwoo2/wiki/Blocks:block)
+* [capture](https://github.com/emulienfou/dwoo2/wiki/Blocks:capture)
+* [{* comments *}](https://github.com/emulienfou/dwoo2/wiki/Blocks:comments)
+* [dynamic](https://github.com/emulienfou/dwoo2/wiki/Blocks:dynamic)
+* [else](https://github.com/emulienfou/dwoo2/wiki/Blocks:else)
+* [elseif](https://github.com/emulienfou/dwoo2/wiki/Blocks:elseif)
+* [for](https://github.com/emulienfou/dwoo2/wiki/Blocks:for)
+* [foreach](https://github.com/emulienfou/dwoo2/wiki/Blocks:foreach)
+* [foreachelse](https://github.com/emulienfou/dwoo2/wiki/Blocks:foreachelse)
+* [forelse](https://github.com/emulienfou/dwoo2/wiki/Blocks:forelse)
+* [if](https://github.com/emulienfou/dwoo2/wiki/Blocks:if)
+* [literal](https://github.com/emulienfou/dwoo2/wiki/Blocks:literal)
+* [loop](https://github.com/emulienfou/dwoo2/wiki/Blocks:loop)
+* [strip](https://github.com/emulienfou/dwoo2/wiki/Blocks:strip)
+* [template](https://github.com/emulienfou/dwoo2/wiki/Blocks:template)
+* [textformat](https://github.com/emulienfou/dwoo2/wiki/Blocks:textformat)
+* [with](https://github.com/emulienfou/dwoo2/wiki/Blocks:with)
 
 ##Functions/Modifiers
 * [assign](https://github.com/emulienfou/dwoo2/wiki/Functions:assign)
