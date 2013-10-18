@@ -51,6 +51,7 @@ Browse the online reference to learn more about built-in features.
 * [extends](https://github.com/emulienfou/dwoo2/wiki/Functions:extends)
 * [fetch](https://github.com/emulienfou/dwoo2/wiki/Functions:fetch)
 * [format_size](https://github.com/emulienfou/dwoo2/wiki/Functions:format_size)
+* [google_analytics](https://github.com/emulienfou/dwoo2/wiki/Functions:google_analytics)
 * [include](https://github.com/emulienfou/dwoo2/wiki/Functions:include)
 * [indent](https://github.com/emulienfou/dwoo2/wiki/Functions:indent)
 * [isset](https://github.com/emulienfou/dwoo2/wiki/Functions:isset)
