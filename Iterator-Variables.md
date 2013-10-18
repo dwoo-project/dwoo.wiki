@@ -1,4 +1,4 @@
-Those variables are special variables that are automatically added to the $dwoo variables when you run an iterator plugin ([foreach](https://github.com/emulienfou/dwoo2/wiki/Blocks:foreach), [loop](https://github.com/emulienfou/dwoo2/wiki/Blocks:loop) or [for](https://github.com/emulienfou/dwoo2/wiki/Blocks:for)).
+Those variables are special variables that are automatically added to the [$dwoo variables](https://github.com/emulienfou/dwoo2/wiki/Dwoo-Variables) when you run an iterator plugin ([foreach](https://github.com/emulienfou/dwoo2/wiki/Blocks:foreach), [loop](https://github.com/emulienfou/dwoo2/wiki/Blocks:loop) or [for](https://github.com/emulienfou/dwoo2/wiki/Blocks:for)).
 
 ##Variables
 * **first** _(bool)_ : true if the item being processed is the first, false otherwise
