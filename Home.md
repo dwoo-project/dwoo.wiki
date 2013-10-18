@@ -57,6 +57,7 @@ Browse the online reference to learn more about built-in features.
 * [google_analytics](https://github.com/emulienfou/dwoo2/wiki/Functions:google_analytics)
 * [gravatar](https://github.com/emulienfou/dwoo2/wiki/Functions:gravatar)
 * [html_state_select](https://github.com/emulienfou/dwoo2/wiki/Functions:html_state_select)
+* [html_select_time](https://github.com/emulienfou/dwoo2/wiki/Functions:html_select_time)
 * [include](https://github.com/emulienfou/dwoo2/wiki/Functions:include)
 * [indent](https://github.com/emulienfou/dwoo2/wiki/Functions:indent)
 * [isset](https://github.com/emulienfou/dwoo2/wiki/Functions:isset)
