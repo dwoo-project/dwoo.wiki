@@ -72,7 +72,7 @@ Browse the online reference to learn more about built-in features.
 * [wordwrap](https://github.com/emulienfou/dwoo2/wiki/Functions:wordwrap)
 
 ##Helpers
-* array
+* [array](https://github.com/emulienfou/dwoo2/wiki/Helpers:array)
 
 ##Pre-Processors
 * smarty_compat
