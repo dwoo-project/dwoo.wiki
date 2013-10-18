@@ -79,6 +79,3 @@ Browse the online reference to learn more about built-in features.
 
 ##Helpers
 * [array](https://github.com/emulienfou/dwoo2/wiki/Helpers:array)
-
-##Filters
-* html_format
