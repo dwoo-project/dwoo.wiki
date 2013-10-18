@@ -25,11 +25,11 @@ Browse the online reference to learn more about built-in features.
 * [foreach](https://github.com/emulienfou/dwoo2/wiki/Blocks:foreach)
 * [foreachelse](https://github.com/emulienfou/dwoo2/wiki/Blocks:foreachelse)
 * [forelse](https://github.com/emulienfou/dwoo2/wiki/Blocks:forelse)
+* [function](https://github.com/emulienfou/dwoo2/wiki/Blocks:function)
 * [if, elseif](https://github.com/emulienfou/dwoo2/wiki/Blocks:if)
 * [literal](https://github.com/emulienfou/dwoo2/wiki/Blocks:literal)
 * [loop](https://github.com/emulienfou/dwoo2/wiki/Blocks:loop)
 * [strip](https://github.com/emulienfou/dwoo2/wiki/Blocks:strip)
-* [template](https://github.com/emulienfou/dwoo2/wiki/Blocks:template)
 * [textformat](https://github.com/emulienfou/dwoo2/wiki/Blocks:textformat)
 * [with](https://github.com/emulienfou/dwoo2/wiki/Blocks:with)
 
