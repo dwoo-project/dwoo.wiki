@@ -41,6 +41,11 @@ Here, the fix_address() function replaces common email address characters with h
 {email_safe($string)}
 ```
 
+If you want add more than one custom plugin, you can specify to the loader a custom directory to serche for, such as :
+```php
+$this->getLoader()->addDirectory(__DIR__ . 'Views/plugins/');
+```
+
 ##How to extends to the \Dwoo\Core class ?
 ```php
 <?php
