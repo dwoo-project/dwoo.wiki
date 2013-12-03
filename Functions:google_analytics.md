@@ -3,7 +3,7 @@ Generate Google Analytics script.
 google_analytics($code, [$domain = ''])
 ```
 * **$code** : Code UA Google Analytics
-* ** $domain** : Specify the domain name
+* **$domain** : Specify the domain name
 
 ##Example
 ```html
