@@ -1,4 +1,4 @@
-Checks whether a variable is not null
+Load other templates in the current template, any variables available in the current template are also available within the included template.
 ```php
 load_templates(string $file)
 ```
