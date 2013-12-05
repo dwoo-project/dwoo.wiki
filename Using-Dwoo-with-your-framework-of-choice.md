@@ -12,6 +12,5 @@ Below is a list of adapters that allow the use of Dwoo in conjunction with some 
 * [Cake PHP]()
 * [Codeigniter]()
 * [Yii](http://www.yiiframework.com/extension/dwoo-view-renderer/)
-* [Okapi](http://svn.liip.ch/repos/public/okapi/ext/view-dwoo/)
 
 > If the framework that you are using is not represented here and you write your own adapter, please post in the forum or send it via email, so we can include it in the next release Dwoo.
