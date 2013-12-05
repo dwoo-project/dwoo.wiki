@@ -7,7 +7,7 @@ These frameworks include support Dwoo, such as the main engine or the optional v
 
 ## Adapters
 Below is a list of adapters that allow the use of Dwoo in conjunction with some popular frameworks:
-* [Agavi]()
+* [Agavi](https://github.com/emulienfou/dwoo2/wiki/Agavi-adapter)
 * [Zend Framework]()
 * [Cake PHP]()
 * [Codeigniter]()
