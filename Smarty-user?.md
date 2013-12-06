@@ -1,2 +1,2 @@
 * [Using the Smarty Adapter to convert your Smarty code](https://github.com/emulienfou/dwoo2/wiki/Using-the-Smarty-Adapter-to-convert-your-Smarty-code)
-* [List of unsupported Smarty features]()
+* [List of unsupported Smarty features](https://github.com/emulienfou/dwoo2/wiki/List-of-unsupported-Smarty-features)
