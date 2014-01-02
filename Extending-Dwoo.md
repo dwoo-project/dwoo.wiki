@@ -7,7 +7,7 @@ To illustrate, consider the following script, which sets up a simple plugin to m
 ```php
 <?php
 // simple plugin
-function fix_address(Dwoo $dwoo, $str) {
+function fix_address(Core $core, $str) {
     return str_replace(
       array('@', '.', '-'), 
       array(' at ', ' dot ', ' dash '), 
