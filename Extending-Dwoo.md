@@ -55,3 +55,5 @@ class MyTemplate extends Core {
 
 }
 ```
+
+> Careful, this class **cannot** be a **Singleton** because plugins clone it!
