@@ -20,10 +20,10 @@ format_size($size)
 
 ##Output
 ```
-123 B
-2 KB
-121 KB
-5 MB
+123.00 B
+2.00 KB
+120.56 KB
+4.77 MB
 1.50 MB
 1536.000 KB
 ```
