@@ -14,12 +14,16 @@ format_size($size)
 {"2049"|format_size}
 {"123456"|format_size}
 {"5000000"|format_size}
+{"1572864"|format_size}
+{format_size("1572864", "KB", 3)}
 ```
 
 ##Output
 ```
-123 Byte
+123 B
 2 KB
 121 KB
 5 MB
+1.50 MB
+1536.000 KB
 ```
