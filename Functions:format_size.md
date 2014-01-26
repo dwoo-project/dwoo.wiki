@@ -3,6 +3,10 @@ Formats a given filesize in bytes into a human readable filesize
 format_size($size)
 ```
 * **size** : the filesize in bytes
+* **unit** : the output unit desired
+* **decimals** : round to display
+
+> Thanks to JR for is helpful function: http://www.if-not-true-then-false.com/2009/format-bytes-with-php-b-kb-mb-gb-tb-pb-eb-zb-yb-converter/
 
 ##Example
 ```html
