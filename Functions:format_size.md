@@ -6,7 +6,7 @@ format_size($size)
 * **unit** : the output unit desired
 * **decimals** : round to display
 
-> Thanks to JR for is helpful function: http://www.if-not-true-then-false.com/2009/format-bytes-with-php-b-kb-mb-gb-tb-pb-eb-zb-yb-converter/
+> Thanks to [JR](http://www.if-not-true-then-false.com/author/juissi/) for is helpful function: http://www.if-not-true-then-false.com/2009/format-bytes-with-php-b-kb-mb-gb-tb-pb-eb-zb-yb-converter/
 
 ##Example
 ```html
