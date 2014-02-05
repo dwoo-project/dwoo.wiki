@@ -18,7 +18,7 @@ So far it has proven to be faster than Smarty in many areas, and it provides a c
 Dwoo 2.0 embedded new features of PHP like Namespaces, so it need at least **PHP 5.3** to run.
 
 ##Installation
-Dwoo not provide a `Composer` installer so you need to include the sources of Dwoo directly in your project and calling the Dwoo Autoloader.
+Dwoo include a `composer.json` file to easily install Dwoo on your server. It's also available on [packagist.org](https://packagist.org/packages/dwoo/dwoo).
 
 ##Basic usage
 This section gives you a brief introduction for include and load Dwoo in your project.
