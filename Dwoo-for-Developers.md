@@ -65,6 +65,7 @@ $dwoo->output($tpl, $data, $compiler);
 ```
 
 ## Set directories
+In this example, we wild see how to use `setCompileDir` and `setTemplateDir` methods.
 ```php
 <?php
 // Include the main class and register autoloader class (it should handle the rest on its own)
