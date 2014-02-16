@@ -14,24 +14,26 @@ It carries the weight of it's age, having old features that are inconsistent com
 Hence Dwoo was born, hoping to provide a more up to date and stronger engine.  
 So far it has proven to be faster than Smarty in many areas, and it provides a compatibility layer to allow developers that have been using Smarty for years to switch their application over to Dwoo progressively.
 
-##Prerequisites
+## Prerequisites
 Dwoo 2.0 embedded new features of PHP like Namespaces, so it need at least **PHP 5.3** to run.
 
-##Installation
+## Installation
 1. Dwoo include a `composer.json` file to easily install Dwoo on your server. It's also available on [packagist.org](https://packagist.org/packages/dwoo/dwoo).
-2. A PHAR archive of Dwoo is also available to use it you just need to call `dwoo.phar` like:
-```php
-<?php
-require 'phar://dwoo.phar';
-```
+2. A PHAR archive of Dwoo is also available.
 
-##Basic usage
+## Usage
 This section gives you a brief introduction for include and load Dwoo in your project.
+
+### Basic
 ```php
 <?php
-// Include the main class, the rest will be automatically loaded
+// Include autoloader
 require 'lib/Dwoo/Autoloader.php';
-Dwoo\Autoloader::register();
+
+// Register Dwoo namespace and register autoloader
+$autoloader = new Dwoo\Autoloader();
+$autoloader->add('Dwoo', 'lib/Dwoo');
+$autoloader->register(true);
 
 // Create the controller, it is reusable and can render multiple templates
 $dwoo = new Dwoo\Core();
@@ -39,8 +41,29 @@ $dwoo = new Dwoo\Core();
 // Create some data
 $data = array('a'=>5, 'b'=>6);
 
-// Output the result ... 
+// Output the result directly ... 
 $dwoo->output('path/to/index.tpl', $data);
 // ... or get it to use it somewhere else
-echo $dwoo->get('path/to/index.tpl', $data);
+$var = $dwoo->get('path/to/index.tpl', $data);
+echo $var;
+```
+
+### Phar archive
+This is the same example as above, using a Phar compile archive.
+```php
+<?php
+// Include phar archive, not need to call autoloader anymore
+require 'phar://dwoo.phar';
+
+// Create the controller, it is reusable and can render multiple templates
+$dwoo = new Dwoo\Core();
+
+// Create some data
+$data = array('a'=>5, 'b'=>6);
+
+// Output the result directly ... 
+$dwoo->output('path/to/index.tpl', $data);
+// ... or get it to use it somewhere else
+$var = $dwoo->get('path/to/index.tpl', $data);
+echo $var;
 ```
