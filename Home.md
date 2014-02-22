@@ -16,7 +16,8 @@ Browse the online reference to learn more about built-in features.
 * [Using Dwoo with your framework of choice](https://github.com/emulienfou/dwoo2/wiki/Using-Dwoo-with-your-framework-of-choice)
 
 ##Blocks/Tags
-* [auto_escape](https://github.com/emulienfou/dwoo2/wiki/Blocks:auto_escape)
+* [a](https://github.com/emulienfou/dwoo/wiki/Blocks:a)
+* [auto_escape](https://github.com/emulienfou/dwoo/wiki/Blocks:autoEscape)
 * [block](https://github.com/emulienfou/dwoo2/wiki/Blocks:block)
 * [capture](https://github.com/emulienfou/dwoo2/wiki/Blocks:capture)
 * [{* comments *}](https://github.com/emulienfou/dwoo2/wiki/Blocks:comments)
