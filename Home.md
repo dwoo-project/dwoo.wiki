@@ -17,7 +17,7 @@ Browse the online reference to learn more about built-in features.
 
 ##Blocks/Tags
 * [a](https://github.com/emulienfou/dwoo/wiki/Blocks:a)
-* [auto_escape](https://github.com/emulienfou/dwoo/wiki/Blocks:autoEscape)
+* [autoEscape](https://github.com/emulienfou/dwoo/wiki/Blocks:autoEscape)
 * [block](https://github.com/emulienfou/dwoo2/wiki/Blocks:block)
 * [capture](https://github.com/emulienfou/dwoo2/wiki/Blocks:capture)
 * [{* comments *}](https://github.com/emulienfou/dwoo2/wiki/Blocks:comments)
