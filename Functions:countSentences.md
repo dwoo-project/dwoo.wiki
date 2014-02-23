@@ -1,13 +1,13 @@
 Counts the sentences in a string
 ```php
-count_sentences(string $value)
+countSentences(string $value)
 ```
 * **value** : the string to process
 
 ##Example:
 ```html
-{count_sentences('ab cd')}
-{count_sentences('ab. cd')}
+{countSentences('ab cd')}
+{countSentences('ab. cd')}
 ```
 
 Output:
