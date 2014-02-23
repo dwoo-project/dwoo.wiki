@@ -1,6 +1,6 @@
 ### 2.0.0beta1 (2014-01-01)
 
-### 2.0.0alpha (2013-09-01
+### 2.0.0alpha (2013-09-01)
 * Add new magic method: Core::__get()
 * Change FunctionDump class to a function
 * Update FunctionDump, implement PHP-REF
