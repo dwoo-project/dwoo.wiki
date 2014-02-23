@@ -1,6 +1,6 @@
 Replaces the search string by the replace string using regular expressions
 ```php
-regex_replace(string $value, string $search, string $replace)
+regexReplace(string $value, string $search, string $replace)
 ```
 * **value** : the string to search into
 * **search** : the string to search for, must be a complete regular expression including delimiters
@@ -9,7 +9,7 @@ regex_replace(string $value, string $search, string $replace)
 
 ##Example
 ```html
-{regex_replace "abcdABCD" "/([a-z])/" "\$1*"}
+{regexReplace "abcdABCD" "/([a-z])/" "\$1*"}
 ```
 
 ##Output
