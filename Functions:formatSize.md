@@ -1,6 +1,6 @@
 Formats a given filesize in bytes into a human readable filesize
 ```php
-format_size($size)
+formatSize($size)
 ```
 * **size** : the filesize in bytes
 * **unit** : the output unit desired
@@ -15,7 +15,7 @@ format_size($size)
 {"123456"|format_size}
 {"5000000"|format_size}
 {"1572864"|format_size}
-{format_size("1572864", "KB", 3)}
+{formatSize("1572864", "KB", 3)}
 ```
 
 ##Output
