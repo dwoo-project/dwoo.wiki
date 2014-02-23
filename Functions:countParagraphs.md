@@ -1,13 +1,13 @@
 Counts the paragraphs in a string
 ```php
-count_paragraphs(string $value)
+countParagraphs(string $value)
 ```
 * **value** : the string to process
 
 ##Example:
 ```html
-{count_paragraphs('ab cd')}
-{count_paragraphs('ab\n cd')}
+{countParagraphs('ab cd')}
+{countParagraphs('ab\n cd')}
 ```
 
 ##Output:
