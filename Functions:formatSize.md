@@ -10,11 +10,11 @@ formatSize($size)
 
 ##Example
 ```html
-{"123"|format_size}
-{"2049"|format_size}
-{"123456"|format_size}
-{"5000000"|format_size}
-{"1572864"|format_size}
+{"123"|formatSize}
+{"2049"|formatSize}
+{"123456"|formatSize}
+{"5000000"|formatSize}
+{"1572864"|formatSize}
 {formatSize("1572864", "KB", 3)}
 ```
 
