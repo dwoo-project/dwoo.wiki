@@ -1,4 +1,6 @@
 ### 2.0.0beta1 (2014-01-01)
+* Introduce anonymous functions inside generated files
+* Functions and Blocks will be now called with CamelCase name (e.g. `auto_escape` became `autoEscape`)
 
 ### 2.0.0alpha (2013-09-01)
 * Add new magic method: Core::__get()
@@ -32,7 +34,7 @@
 * Change functions and classes name from underscore style to CamelCase
 * Move all plugins inside Dwoo folder, now you need to specify an
   external folder of Dwoo's lib to add your cusomized plugins
-* Add Dwoo namespace, now Dwoo is compatible with PHP 5.3+
+* Add **Dwoo namespace**, now **Dwoo is compatible with PHP 5.3+**
 * Remove Dwoo_ from each files
 
 ### 1.2.0 (2011-02-15)
