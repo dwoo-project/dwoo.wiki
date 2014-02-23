@@ -1,6 +1,6 @@
 Outputs a valid (X)HTML DOCTYPE
 ```php
-FunctionDocType([$docType = ''])
+docType([$docType = ''])
 ```
 * **docType** : the name of the doctype, falls back to HTML5 if not recognized or given
 
@@ -17,8 +17,8 @@ FunctionDocType([$docType = ''])
 
 ##Example
 ```
-{doc_type XHTML1_STRICT}
-{doc_type}
+{docType XHTML1_STRICT}
+{docType}
 ```
 
 ##Output
