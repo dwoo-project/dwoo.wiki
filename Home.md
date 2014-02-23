@@ -7,7 +7,7 @@ Read the online documentation to learn more about Dwoo.
 * [Extending Dwoo](https://github.com/emulienfou/dwoo2/wiki/Extending-Dwoo)
 * [License](https://github.com/emulienfou/dwoo2/wiki/License)
 
-#Dwoo Reference
+# Dwoo Reference
 Browse the online reference to learn more about built-in features.
 
 * [Iterator Variables](https://github.com/emulienfou/dwoo2/wiki/Iterator-Variables)
@@ -15,7 +15,7 @@ Browse the online reference to learn more about built-in features.
 * [Shortcuts](https://github.com/emulienfou/dwoo2/wiki/Shortcuts)
 * [Using Dwoo with your framework of choice](https://github.com/emulienfou/dwoo2/wiki/Using-Dwoo-with-your-framework-of-choice)
 
-##Blocks/Tags
+## Blocks/Tags
 * [a](https://github.com/emulienfou/dwoo/wiki/Blocks:a)
 * [autoEscape](https://github.com/emulienfou/dwoo/wiki/Blocks:autoEscape)
 * [block](https://github.com/emulienfou/dwoo2/wiki/Blocks:block)
@@ -35,7 +35,7 @@ Browse the online reference to learn more about built-in features.
 * [textformat](https://github.com/emulienfou/dwoo2/wiki/Blocks:textformat)
 * [with](https://github.com/emulienfou/dwoo2/wiki/Blocks:with)
 
-##Functions/Modifiers
+## Functions/Modifiers
 * [assign](https://github.com/emulienfou/dwoo2/wiki/Functions:assign)
 * [capitalize](https://github.com/emulienfou/dwoo2/wiki/Functions:capitalize)
 * [cat](https://github.com/emulienfou/dwoo2/wiki/Functions:cat)
@@ -82,5 +82,8 @@ Browse the online reference to learn more about built-in features.
 * [whitespace (strip)](https://github.com/emulienfou/dwoo2/wiki/Functions:whitespace)
 * [wordwrap](https://github.com/emulienfou/dwoo2/wiki/Functions:wordwrap)
 
-##Helpers
+## Helpers
 * [array](https://github.com/emulienfou/dwoo2/wiki/Helpers:array)
+
+# Changelog
+Link to [changelog](https://github.com/emulienfou/dwoo2/wiki/Changelog)
