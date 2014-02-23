@@ -1,13 +1,13 @@
 Generate Google Analytics script.
 ```php
-google_analytics($code, [$domain = ''])
+googleAnalytics($code, [$domain = ''])
 ```
 * **$code** : Code UA Google Analytics
 * **$domain** : Specify the domain name
 
 ##Example
 ```html
-{google_analytics code="UA-xxxxxxxx-1"}
+{googleAnalytics code="UA-xxxxxxxx-1"}
 ```
 
 ##Output
