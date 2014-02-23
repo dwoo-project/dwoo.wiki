@@ -6,7 +6,6 @@
 * Add new magic method: Core::__get()
 * Change FunctionDump class to a function
 * Update FunctionDump, implement PHP-REF
-* Add PHP-REF (@see https://github.com/digitalnature/php-ref)
 * Remove plugin FunctionDumpObj
 * Fix functionDateFormat
 * Update Autoloader, to loading functions plugins
