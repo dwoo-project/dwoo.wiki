@@ -1,6 +1,6 @@
 Creates select boxes for any/all of hour, minute, seconds and meridian.
 ```php
-html_select_time( [$prefix = "Time_", [$time = null, [$display_hours = true, [$display_minutes = true, [$display_seconds = true, [$display_meridian = true, [$use_24_hours = true, [$minute_interval = 1, [$second_interval = 1, [$field_array = null, [$all_extra = "", [$hour_extra = "", [$minute_extra = "", [$second_extra = "", [$meridian_extra = ""]]]]]]]]]]]]]]] )
+htmlSelectTime( [$prefix = "Time_", [$time = null, [$display_hours = true, [$display_minutes = true, [$display_seconds = true, [$display_meridian = true, [$use_24_hours = true, [$minute_interval = 1, [$second_interval = 1, [$field_array = null, [$all_extra = "", [$hour_extra = "", [$minute_extra = "", [$second_extra = "", [$meridian_extra = ""]]]]]]]]]]]]]]] )
 ```
 * **prefix** : the prefix to attach to name
 * **time** : the time to use, can be any value parseable by strtotime(), a mysql timestamp or a unix timestamp
@@ -20,7 +20,7 @@ html_select_time( [$prefix = "Time_", [$time = null, [$display_hours = true, [$d
 
 ##Basic Usage
 ```html
-{html_select_time}
+{htmlSelectTime}
 ```
 
 ##Output
@@ -62,7 +62,7 @@ html_select_time( [$prefix = "Time_", [$time = null, [$display_hours = true, [$d
 
 ##Extended Example
 ```html
-{html_select_time prefix="MyTime_" display_seconds=false use_24_hours=false}
+{htmlSelectTime prefix="MyTime_" display_seconds=false use_24_hours=false}
 ```
 
 ##Output
