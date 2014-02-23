@@ -2,7 +2,7 @@ Removes all html tags
 ```php
 stripTags(string $value, [ bool $addspace = true ])
 ```
-* **value* : the string to process
+* **value** : the string to process
 * **addspace** : if true, a space is added in place of every removed tag
 
 ##Example
