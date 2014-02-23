@@ -1,12 +1,12 @@
 Counts the words in a string
 ```php
-count_words(string $value)
+countWords(string $value)
 ```
 * **value** : the string to process
 
 ##Example:
 ```html
-{count_words('ab cd')}
+{countWords('ab cd')}
 ```
 
 ##Output:
