@@ -34,6 +34,9 @@ class BlockTest extends Plugin {
 ```
 
 ### Precompiled block plugins
+More complex to build as they make use of the `preProcessing` and `postProcessing` methods, precompiled block plugins allowed complex things like **if**, **elseif**, **foreach**, **for** and so on to be made as plugins completely separated from the compiler.  
+Those plugins that are completely handled by the compiler should implement the `\Dwoo\ICompilable\Block` interface, which does nothing but tells the compiler that the plugin should not be loaded at runtime, which enhances performances a bit.  
+The block compiler functions have the particularity to receive two sets of arguments in **$params**, one set containing the output-ready php safe values, accessible through `\Dwoo\Utils::getCompiledParams($params)`, and the other set that contains the original arguments provided by the template source, which are accessible through `\Dwoo\Utils::getRealParams($params)`. This is required in some rare cases, but usually the first method is sufficient.
 ```php
 <?php
 use Dwoo\Block\Plugin;
