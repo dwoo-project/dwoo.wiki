@@ -13,5 +13,13 @@ class FunctionTest extends Plugin {
 ## Precompiled modifier plugin
 ```php
 <?php
+use Dwoo\Compiler;
+use Dwoo\ICompilable;
+use Dwoo\Plugin;
+class FunctionTest extends Plugin implements ICompilable {
 
+    public static function compile(Compiler $compiler, $value) {
+
+    }
+}
 ```
