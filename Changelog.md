@@ -1,4 +1,5 @@
 ### 2.0.0beta1 (2014-01-01)
+* Functions are now only classes. Can be autoloaded! 
 * Introduce anonymous functions inside generated files
 * Functions and Blocks will be now called with CamelCase name (e.g. `auto_escape` became `autoEscape`)
 
