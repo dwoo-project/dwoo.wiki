@@ -12,8 +12,7 @@ class BlockTest extends Plugin {
     } 
  
     // this is called when the block is required to output it's data, it should read $this->buffer, process it and return it
-    public function process() { 
-        
+    public function process() {
     } 
 }
 ```
