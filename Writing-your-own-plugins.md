@@ -11,7 +11,7 @@ However, for those plugins to work correctly, they must follow some naming conve
 ## Blocks vs Functions
 
 
-## Block/Tag
+## Blocks/Tags
 ### Simple block plugins
 ```php
 <?php
