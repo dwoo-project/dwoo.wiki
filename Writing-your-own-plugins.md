@@ -66,11 +66,11 @@ class BlockUpper extends Plugin implements Block {
 ```php
 <?php
 use Dwoo\Plugin;
-class FunctionTest extends Plugin {
+class FunctionUpper extends Plugin {
 
-	public function process($value) {
-		
-	}
+    public function process($value) {
+        return strtoupper($value);
+    }
 }
 ```
 
@@ -80,10 +80,10 @@ class FunctionTest extends Plugin {
 use Dwoo\Compiler;
 use Dwoo\ICompilable;
 use Dwoo\Plugin;
-class FunctionTest extends Plugin implements ICompilable {
+class FunctionUpper extends Plugin implements ICompilable {
 
     public static function compile(Compiler $compiler, $value) {
-
+        return 'strotoupper('.$value.')';
     }
 }
 ```
