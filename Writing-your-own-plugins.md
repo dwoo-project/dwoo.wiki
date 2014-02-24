@@ -17,7 +17,7 @@ Those are the default block type, that you are most likely to want to use, by de
 ```php
 <?php
 use Dwoo\Block\Plugin;
-class BlockTest extends Plugin { 
+class BlockUpper extends Plugin { 
     // parameters go here if you need any settings
     public function init() { 
     } 
@@ -28,7 +28,7 @@ class BlockTest extends Plugin {
  
     // this is called when the block is required to output it's data, it should read $this->buffer, process it and return it
     public function process() {
-        return $this->buffer; 
+        return strtoupper($this->buffer);
     } 
 }
 ```
@@ -37,13 +37,13 @@ class BlockTest extends Plugin {
 More complex to build as they make use of the `preProcessing` and `postProcessing` methods, precompiled block plugins allowed complex things like **if**, **elseif**, **foreach**, **for** and so on to be made as plugins completely separated from the compiler.  
 Those plugins that are completely handled by the compiler should implement the `\Dwoo\ICompilable\Block` interface, which does nothing but tells the compiler that the plugin should not be loaded at runtime, which enhances performances a bit.  
 The block compiler functions have the particularity to receive two sets of arguments in **$params**, one set containing the output-ready php safe values, accessible through `\Dwoo\Compiler::getCompiledParams($params)`, and the other set that contains the original arguments provided by the template source, which are accessible through `\Dwoo\Compiler::getRealParams($params)`. This is required in some rare cases, but usually the first method is sufficient.  
-Here is an example that compiles our now famous test plugin. However this example is quite limited and I advise you to look at **for**, **foreach** and **if** plugins for more advanced implementations.
+Here is an example that compiles our now famous upper plugin. However this example is quite limited and I advise you to look at **for**, **foreach** and **if** plugins for more advanced implementations.
 ```php
 <?php
 use Dwoo\Block\Plugin;
 use Dwoo\Compiler;
 use Dwoo\ICompilable\Block;
-class BlockTest extends Plugin implements Block {
+class BlockUpper extends Plugin implements Block {
 
     public function init() {
     }
