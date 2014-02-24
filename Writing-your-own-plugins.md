@@ -51,3 +51,5 @@ class BlockTest extends Plugin implements Block {
     } 
 }
 ```
+
+## Functions/Modifiers
