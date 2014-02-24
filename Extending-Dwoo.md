@@ -1,6 +1,6 @@
 Dwoo can be extended in many ways; you can add extra `blocks` or `functions`. You can even extend the `Core` itself for your application.
 
-##Add custom plugin(s)
+## Add custom plugin(s)
 In addition to providing you with an abundance of built-in plugins, Dwoo also allows you to create your own. These plugins may be implemented as user-defined functions or standalone classes, and can be either manually added at run-time via Dwoo’s `addPlugin()` method or automatically loaded by the Dwoo autoloader.
 
 To illustrate, consider the following script, which sets up a simple plugin to manipulate email addresses:
@@ -47,7 +47,7 @@ If you want add more than one custom plugin, you can specify to the loader a cus
 $this->getLoader()->addDirectory(__DIR__ . 'Views/plugins/');
 ```
 
-##How to extends to the \Dwoo\Core class ?
+## How to extends to the \Dwoo\Core class ?
 ```php
 <?php
 use \Dwoo\Core;
@@ -55,5 +55,6 @@ class MyTemplate extends Core {
 
 }
 ```
-
 > Careful, this class **cannot** be a **Singleton** because plugins clone it!
+
+## Create your own plugins
