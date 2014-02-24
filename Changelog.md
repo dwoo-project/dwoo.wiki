@@ -2,6 +2,7 @@
 * Functions are now only classes. Can be autoloaded! 
 * Introduce anonymous functions inside generated files
 * Functions and Blocks will be now called with CamelCase name (e.g. `auto_escape` became `autoEscape`)
+* Lots of bug fixed
 
 ### 2.0.0alpha (2013-09-01)
 * Add new magic method: Core::__get()
