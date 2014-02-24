@@ -56,9 +56,3 @@ class MyTemplate extends Core {
 }
 ```
 > Careful, this class **cannot** be a **Singleton** because plugins clone it!
-
-## Writing your own plugins
-Dwoo plugins come in different flavours, **functions/modifiers**, **blocks/tags** and **filters**. All of those need to be build with classes.
-
-Before we start, you should know about those general plugin features :
-* Dwoo automatically loads the plugins that are in it's **Plugins** directory.
