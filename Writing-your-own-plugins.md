@@ -8,6 +8,9 @@ However, for those plugins to work correctly, they must follow some naming conve
 
 * The main functions for each plugin, the ones that accept the parameters, can have a rest array parameters, which aggregates all unmapped parameters. It has to be declared as `array $rest` or `array $rest=array()` to work as it should. See the [array](https://github.com/emulienfou/dwoo/wiki/Helpers:array) and [math](https://github.com/emulienfou/dwoo/wiki/Functions:math) plugins for examples.
 
+## Blocks vs Functions
+
+
 ## Block/Tag
 ### Simple block plugins
 ```php
