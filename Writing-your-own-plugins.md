@@ -13,6 +13,7 @@ However, for those plugins to work correctly, they must follow some naming conve
 
 ## Blocks/Tags
 ### Simple block plugins
+Those are the default block type, that you are most likely to want to use, by default they automatically buffer all their content and then `process()` is called at the end. That's where you should do your work, anyway here is an example :
 ```php
 <?php
 use Dwoo\Block\Plugin;
@@ -27,6 +28,7 @@ class BlockTest extends Plugin {
  
     // this is called when the block is required to output it's data, it should read $this->buffer, process it and return it
     public function process() {
+        return $this->buffer; 
     } 
 }
 ```
