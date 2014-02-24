@@ -7,3 +7,47 @@ However, for those plugins to work correctly, they must follow some naming conve
 * The parameter names that you define in your plugin and the default values as well are important, because that will define the parameter names to use in the template when you call that plugin, and it will also allow the compiler to detect when a required argument is missing, so that plugins don't have to handle that logic.
 
 * The main functions for each plugin, the ones that accept the parameters, can have a rest array parameters, which aggregates all unmapped parameters. It has to be declared as `array $rest` or `array $rest=array()` to work as it should. See the [array](https://github.com/emulienfou/dwoo/wiki/Helpers:array) and [math](https://github.com/emulienfou/dwoo/wiki/Functions:math) plugins for examples.
+
+## Block/Tag
+## Simple block plugins
+```php
+<?php
+use Dwoo\Block\Plugin;
+class BlockTest extends Plugin { 
+    // parameters go here if you need any settings
+    public function init() { 
+    } 
+ 
+    // this can be ommitted, it's called once when the block ends, don't implement if you don't need it
+    public function end() { 
+    } 
+ 
+    // this is called when the block is required to output it's data, it should read $this->buffer, process it and return it
+    public function process() {
+    } 
+}
+```
+
+## Precompiled block plugins
+```php
+<?php
+use Dwoo\Block\Plugin;
+use Dwoo\Compiler;
+use Dwoo\ICompilable\Block;
+class BlockTest extends Plugin implements Block {
+
+    public function init() {
+    }
+ 
+    public static function preProcessing(Compiler $compiler, array $params, $prepend, $append, $type) { 
+        return Compiler::PHP_OPEN.$prepend.' ob_start(); '.$append . Compiler::PHP_CLOSE; 
+    } 
+ 
+    public static function postProcessing(Compiler $compiler, array $params, $prepend, $append, $content) {
+        // the block is responsible for outputting it's entire content (passed as $content), 
+        // so you can transform it and then return it, but in this case we don't because 
+        // we want the content to be uppercased at runtime and not at compile time
+        return $content . Compiler::PHP_OPEN.$prepend.' $tmp = ob_get_clean(); echo strtoupper($tmp); '.$append . Compiler::PHP_CLOSE; 
+    } 
+}
+```
