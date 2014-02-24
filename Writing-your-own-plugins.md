@@ -53,7 +53,7 @@ class BlockTest extends Plugin implements Block {
 ```
 
 ## Functions/Modifiers
-## Simple modifier plugin
+### Simple modifier plugin
 ```php
 <?php
 use Dwoo\Plugin;
@@ -65,7 +65,7 @@ class FunctionTest extends Plugin {
 }
 ```
 
-## Precompiled modifier plugin
+### Precompiled modifier plugin
 ```php
 <?php
 use Dwoo\Compiler;
