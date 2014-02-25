@@ -6,7 +6,7 @@ However, for those plugins to work correctly, they must follow some naming conve
 
 * The parameter names that you define in your plugin and the default values as well are important, because that will define the parameter names to use in the template when you call that plugin, and it will also allow the compiler to detect when a required argument is missing, so that plugins don't have to handle that logic.
 
-* All plugins **always have access to the Core class**. From a simple plugin you can access using: `$this->core`, however from a precompiled plugin you can access using: `$compiler->getCore()`.
+* All plugins **always have access to the Core class**.
 
 * The main functions for each plugin, the ones that accept the parameters, can have a rest array parameters, which aggregates all unmapped parameters. It has to be declared as `array $rest` or `array $rest=array()` to work as it should. See the [array](https://github.com/emulienfou/dwoo/wiki/Helpers:array) and [math](https://github.com/emulienfou/dwoo/wiki/Functions:math) plugins for examples.
 
@@ -89,3 +89,12 @@ class FunctionUpper extends Plugin implements ICompilable {
     }
 }
 ```
+
+## FAQ
+### How can i access to a Core object ?
+From a simple plugin you can access using: `$this->core`, however from a precompiled plugin you can access using: `$compiler->getCore()`.
+
+### How can i get data from a class inside a Plugin ?
+To do this, you have 2 solutions:  
+1. Using a static method. You can call your static method like: `Class::method();`  
+2. Passing your data to `\Dwoo\Plugin` class.
