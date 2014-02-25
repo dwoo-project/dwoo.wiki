@@ -97,4 +97,4 @@ From a simple plugin you can access using: `$this->core`, however from a precomp
 ### How can i get data from a class inside a Plugin ?
 To do this, you have 2 solutions:  
 1. Using a static method. You can call your static method like: `Class::method();`  
-2. Passing your data to `\Dwoo\Plugin` class. You need to use the next method to push data: `Core::setPluginData(array());` and the `Core::getPluginData()` to retrieve your data.
+2. Passing your data to `\Dwoo\Plugin` class. You need to use the next method to push data: `Core::setPluginData();` and the `Core::getPluginData()` to retrieve your data.
