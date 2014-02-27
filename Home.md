@@ -4,6 +4,7 @@ Read the online documentation to learn more about Dwoo.
 * [Introduction / Installation](https://github.com/emulienfou/dwoo2/wiki/Introduction)
 * [Dwoo for Designers](https://github.com/emulienfou/dwoo2/wiki/Dwoo-for-Designers)
 * [Dwoo for Developers](https://github.com/emulienfou/dwoo2/wiki/Dwoo-for-Developers)
+* [Smarty user?](https://github.com/emulienfou/dwoo/wiki/Smarty-user%3F)
 * [Extending Dwoo](https://github.com/emulienfou/dwoo2/wiki/Extending-Dwoo)
 * [Writing your own plugins](https://github.com/emulienfou/dwoo/wiki/Writing-your-own-plugins)
 * [License](https://github.com/emulienfou/dwoo2/wiki/License)
