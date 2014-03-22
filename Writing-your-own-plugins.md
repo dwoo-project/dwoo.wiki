@@ -47,7 +47,8 @@ use Dwoo\Compiler;
 use Dwoo\ICompilable\Block;
 class BlockUpper extends Plugin implements Block {
 
-    public function init() {
+    public function begin() {
+
     }
  
     public static function preProcessing(Compiler $compiler, array $params, $prepend, $append, $type) { 
