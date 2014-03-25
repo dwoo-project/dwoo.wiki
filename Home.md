@@ -1,4 +1,4 @@
-# Dwoo Documentation
+# Dwoo 2.x Documentation
 Read the online documentation to learn more about Dwoo.
 
 * [Introduction / Installation](https://github.com/emulienfou/dwoo2/wiki/Introduction)
