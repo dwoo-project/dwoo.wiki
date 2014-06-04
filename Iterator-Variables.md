@@ -20,7 +20,7 @@ Those variables are special variables that are automatically added to the [$dwoo
       First element
    {elseif $dwoo.foreach.default.index == 2}
       Second element
-   {else if $dwoo.foreach.default.last}
+   {elseif $dwoo.foreach.default.last}
       Last element
    {/if}
 {/foreach}
