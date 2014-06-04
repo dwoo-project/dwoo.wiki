@@ -18,7 +18,7 @@ Those variables are special variables that are automatically added to the [$dwoo
 {foreach $mArr, key, value, name='default'}
    {if $dwoo.foreach.default.first}
       First element
-   {else if $dwoo.foreach.default.index == 2}
+   {elseif $dwoo.foreach.default.index == 2}
       Second element
    {else if $dwoo.foreach.default.last}
       Last element
