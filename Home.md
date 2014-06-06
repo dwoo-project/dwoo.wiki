@@ -91,4 +91,4 @@ Browse the online reference to learn more about built-in features.
 Link to [changelog](https://github.com/emulienfou/dwoo2/wiki/Changelog)
 
 # Dwoo 1.x Documentation
-Back [here](https://github.com/emulienfou/dwoo/wiki/%5B1.x%5D-Documentation) !
+Back [here](http://web.archive.org/web/20130404161246/http://wiki.dwoo.org/index.php/Main_Page) !
