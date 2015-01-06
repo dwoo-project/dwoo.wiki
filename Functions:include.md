@@ -23,7 +23,7 @@ index.html:
   </head>
   <body>
  
-    {include('header.html')}
+    {include file="header.html"}
  
   </body>
 </html>
@@ -70,7 +70,7 @@ site_header.tpl:
 
 page_about.tpl:
 ```html
-{include(file='site_header.tpl' title='About Us')}
+{include file="site_header.tpl" title="About Us"}
  
 <!-- Other content for a company "About us" webpage goes here -->
 ```
